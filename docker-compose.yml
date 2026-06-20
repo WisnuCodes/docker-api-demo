@@ -1,0 +1,16 @@
+# docker-compose.yml
+
+# Daftar services (container)
+services:
+  # Nama service (bebas)
+  web:
+    # Build dari Dockerfile di folder saat ini
+    build: .
+    
+    # Port mapping: HOST:CONTAINER
+    ports:
+      - "3000:3000"
+      
+    # Environment variables
+    environment:
+      - NODE_ENV=development

@@ -1,0 +1,11 @@
+{
+  "name": "docker-tutorial",
+  "version": "1.0.0",
+  "description": "Aplikasi sederhana untuk belajar Docker",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Nama Kamu",
+  "license": "MIT"
+}
